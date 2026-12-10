@@ -16,15 +16,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 01 December 2026 - To: 08 December 2026
+From: 02 December 2026 - To: 09 December 2026
 
-Total Time: 2 hrs 35 mins
+Total Time: 3 hrs 9 mins
 
-JSON         51 mins               ████████▒░░░░░░░░░░░░░░░░   32.71 %
-Markdown     37 mins               ██████░░░░░░░░░░░░░░░░░░░   23.82 %
-YAML         32 mins               █████▒░░░░░░░░░░░░░░░░░░░   21.05 %
-TypeScript   29 mins               ████▓░░░░░░░░░░░░░░░░░░░░   19.18 %
-Bash         4 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.01 %
+JSON          58 mins               ███████▓░░░░░░░░░░░░░░░░░   31.03 %
+TypeScript    45 mins               ██████░░░░░░░░░░░░░░░░░░░   24.17 %
+Markdown      43 mins               █████▓░░░░░░░░░░░░░░░░░░░   23.15 %
+YAML          32 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.33 %
+Bash          6 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.26 %
 ```
 
 <!--END_SECTION:waka-->
